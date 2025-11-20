@@ -35,7 +35,7 @@ class ListProduits extends StatelessWidget {
             margin: EdgeInsets.all(10),
             child: ListTile(
               title: Text(
-                Produit.prix,
+                Produit.nom,
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
               subtitle: Text("${Produit.prix} \$"),
